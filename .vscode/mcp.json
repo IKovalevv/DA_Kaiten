@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "kaiten": {
+      "type": "stdio",
+      "command": "kaiten-mcp"
+    }
+  }
+}

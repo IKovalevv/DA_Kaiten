@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "kaiten": {
+      "command": "kaiten-mcp"
+    }
+  }
+}
